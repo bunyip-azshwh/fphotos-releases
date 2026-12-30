@@ -4,7 +4,7 @@ Kho phát hành chính thức của **Fphotos** cho Windows 10/11 (64-bit) — b
 
 - **Trang chủ & Tải về:** https://fphotos.id.vn
 - **Bản phát hành mới nhất:** https://github.com/bunyip-azshwh/fphotos-releases/releases/latest
-- **Hỗ trợ & Báo lỗi:** https://t.me/azshwh
+- **Báo lỗi:** Gửi trực tiếp trong ứng dụng Fphotos (**Cài đặt → Báo lỗi & Nhật ký**)
 
 ## Kiểm tra an toàn trước khi cài
 
